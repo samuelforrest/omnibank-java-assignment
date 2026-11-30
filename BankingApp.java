@@ -1,0 +1,211 @@
+import java.util.Scanner;
+
+public class BankingApp {
+  public static Scanner scanner = new Scanner(System.in);
+  public static String name = "";
+  public static String email = "";
+  public static String phone = "";
+  public static String occupation = "";
+  public static String income = "";
+  public static String postcode = "";
+  public static String[] accountTypes = { "Current", "Savings", "Investment" };
+  public static Account[] accounts = new Account[3];
+
+  public static void main(String[] args) {
+    createUser();
+
+    String option = "";
+    while (!option.equals("q")) {
+      System.out.println();
+      System.out.println("What would you like to do?");
+      System.out.println("O - Open an account");
+      System.out.println("D - Deposit");
+      System.out.println("W - Withdraw");
+      System.out.println("T - Transfer between accounts");
+      System.out.println("X - Close an account");
+      System.out.println("V - View your details");
+      System.out.println("Q - Quit");
+      option = scanner.nextLine().toLowerCase();
+
+      if (option.equals("o")) {
+        openAccount();
+      } else if (option.equals("d")) {
+        deposit();
+      } else if (option.equals("w")) {
+        withdraw();
+      } else if (option.equals("t")) {
+        transfer();
+      } else if (option.equals("x")) {
+        closeAccount();
+      } else if (option.equals("v")) {
+        viewDetails();
+      } else if (!option.equals("q")) {
+        System.out.println("Invalid option, please try again.");
+      }
+    }
+
+    System.out.println("Thank you for banking with SamBank.");
+  }
+
+  public static void createUser() {
+    System.out.println("What is your full name?");
+    name = scanner.nextLine();
+    System.out.println("What is your email address?");
+    email = scanner.nextLine();
+    System.out.println("What is your phone number?");
+    phone = scanner.nextLine();
+    System.out.println("What is your occupation?");
+    occupation = scanner.nextLine();
+    System.out.println("What is your income, in £ GBP?");
+    income = scanner.nextLine();
+    System.out.println("What is your postcode?");
+    postcode = scanner.nextLine();
+    System.out.println("Thank you, " + name + ". Your profile has been created.");
+  }
+
+  public static double readAmount() {
+    while (true) {
+      System.out.println("Enter an amount in £:");
+      String input = scanner.nextLine();
+      try {
+        double amount = Double.parseDouble(input);
+        if (amount >= 0) {
+          return amount;
+        }
+        System.out.println("The amount cannot be negative.");
+      } catch (NumberFormatException e) {
+        System.out.println("That is not a valid number.");
+      }
+    }
+  }
+
+  public static int chooseAccountType() {
+    while (true) {
+      System.out.println("Which account? C - Current, S - Savings, I - Investment");
+      String choice = scanner.nextLine().toLowerCase();
+      if (choice.equals("c")) {
+        return 0;
+      } else if (choice.equals("s")) {
+        return 1;
+      } else if (choice.equals("i")) {
+        return 2;
+      }
+      System.out.println("Invalid option, please try again.");
+    }
+  }
+
+  public static Account chooseOpenAccount() {
+    int index = chooseAccountType();
+    if (accounts[index] == null) {
+      System.out.println("You do not have a " + accountTypes[index] + " account.");
+    }
+    return accounts[index];
+  }
+
+  public static void openAccount() {
+    int index = chooseAccountType();
+    if (accounts[index] != null) {
+      System.out.println("You already have a " + accountTypes[index] + " account.");
+      return;
+    }
+    System.out.println("How much would you like to deposit to start with?");
+    double amount = readAmount();
+    accounts[index] = new Account(accountTypes[index], amount);
+    System.out.println("Account opened: " + accounts[index]);
+  }
+
+  public static void deposit() {
+    Account account = chooseOpenAccount();
+    if (account == null) {
+      return;
+    }
+    System.out.println("How much would you like to deposit?");
+    double amount = readAmount();
+    account.deposit(amount);
+    System.out.println("Deposit complete. " + account);
+  }
+
+  public static void withdraw() {
+    Account account = chooseOpenAccount();
+    if (account == null) {
+      return;
+    }
+    System.out.println("How much would you like to withdraw?");
+    double amount = readAmount();
+    if (account.withdraw(amount)) {
+      System.out.println("Withdrawal complete. " + account);
+    } else {
+      System.out.println("You do not have enough money. " + account);
+    }
+  }
+
+  public static void transfer() {
+    System.out.println("Transfer FROM:");
+    Account from = chooseOpenAccount();
+    if (from == null) {
+      return;
+    }
+    System.out.println("Transfer TO:");
+    Account to = chooseOpenAccount();
+    if (to == null) {
+      return;
+    }
+    if (from == to) {
+      System.out.println("You cannot transfer to the same account.");
+      return;
+    }
+
+    System.out.println("How much would you like to transfer?");
+    double amount = readAmount();
+    if (from.withdraw(amount)) {
+      to.deposit(amount);
+      System.out.println("Transfer complete.");
+      System.out.println(from);
+      System.out.println(to);
+    } else {
+      System.out.println("You do not have enough money. " + from);
+    }
+  }
+
+  public static void closeAccount() {
+    int index = chooseAccountType();
+    if (accounts[index] == null) {
+      System.out.println("You do not have a " + accountTypes[index] + " account.");
+      return;
+    }
+
+    System.out.println("Are you sure you want to close your " + accounts[index] + "? (Y/N)");
+    String confirm = scanner.nextLine().toLowerCase();
+    if (confirm.equals("y")) {
+      System.out.println("£" + String.format("%.2f", accounts[index].getBalance()) + " has been paid out to you.");
+      accounts[index] = null;
+      System.out.println("Your " + accountTypes[index] + " account has been closed.");
+    } else {
+      System.out.println("Your account has not been closed.");
+    }
+  }
+
+  public static void viewDetails() {
+    System.out.println();
+    System.out.println("--- Your Details ---");
+    System.out.println("Name: " + name);
+    System.out.println("Email: " + email);
+    System.out.println("Phone: " + phone);
+    System.out.println("Occupation: " + occupation);
+    System.out.println("Income: £" + income);
+    System.out.println("Postcode: " + postcode);
+
+    System.out.println();
+    System.out.println("--- Your Accounts ---");
+    boolean hasAccount = false;
+    for (int i = 0; i < accounts.length; i++) {
+      if (accounts[i] != null) {
+        System.out.println(accounts[i]);
+        hasAccount = true;
+      }
+    }
+    if (!hasAccount) {
+      System.out.println("You have not opened any accounts yet.");
+    }
+  }
+}
