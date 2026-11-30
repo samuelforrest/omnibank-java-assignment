@@ -1,6 +1,4 @@
-# omnibank-java-assignment
-
-# Bank Account Digital Artefact
+# Omni Bank Account Digital Artefact
 
 This is my bank account digital artefact, which I am making for my first Java programming assignment as part of my degree apprenticeship with Manchester Metropolitan University and Barclays.
 

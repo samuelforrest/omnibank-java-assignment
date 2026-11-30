@@ -1,4 +1,3 @@
-// A single bank account (current, savings or investment)
 public class Account {
   private String type;
   private int accountNumber;
