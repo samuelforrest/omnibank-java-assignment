@@ -15,6 +15,7 @@ public class BankingApp {
     createUser();
 
     String option = "";
+
     while (!option.equals("q")) {
       System.out.println();
       System.out.println("What would you like to do?");
@@ -44,7 +45,7 @@ public class BankingApp {
       }
     }
 
-    System.out.println("Thank you for banking with SamBank.");
+    System.out.println("Thank you for banking with Omni Bank.");
   }
 
   public static void createUser() {
@@ -194,10 +195,11 @@ public class BankingApp {
     System.out.println("Occupation: " + occupation);
     System.out.println("Income: £" + income);
     System.out.println("Postcode: " + postcode);
-
     System.out.println();
     System.out.println("--- Your Accounts ---");
+
     boolean hasAccount = false;
+
     for (int i = 0; i < accounts.length; i++) {
       if (accounts[i] != null) {
         System.out.println(accounts[i]);
