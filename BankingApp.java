@@ -2,9 +2,13 @@ import java.util.Scanner;
 
 public class BankingApp {
   public static Scanner scanner = new Scanner(System.in);
-  public static String name = "";
+  public static String firstName = "";
+  public static String middleName = "";
+  public static String lastName = "";
   public static String email = "";
   public static String phone = "";
+  public static String dob = "";
+  public static String country = "";
   public static String occupation = "";
   public static String income = "";
   public static String postcode = "";
@@ -49,19 +53,27 @@ public class BankingApp {
   }
 
   public static void createUser() {
-    System.out.println("What is your full name?");
-    name = scanner.nextLine();
+    System.out.println("What is your first name?");
+    firstName = scanner.nextLine();
+    System.out.println("What is your middle name?");
+    middleName = scanner.nextLine();
+    System.out.println("What is your last name?");
+    lastName = scanner.nextLine();
     System.out.println("What is your email address?");
     email = scanner.nextLine();
     System.out.println("What is your phone number?");
     phone = scanner.nextLine();
+    System.out.println("What is your date of birth?");
+    dob = scanner.nextLine();
+    System.out.println("What is your country of nationality?");
+    country = scanner.nextLine();
     System.out.println("What is your occupation?");
     occupation = scanner.nextLine();
     System.out.println("What is your income, in £ GBP?");
     income = scanner.nextLine();
     System.out.println("What is your postcode?");
     postcode = scanner.nextLine();
-    System.out.println("Thank you, " + name + ". Your profile has been created.");
+    System.out.println("Thank you, " + firstName + ". Your profile has been created.");
   }
 
   public static double readAmount() {
@@ -189,9 +201,11 @@ public class BankingApp {
   public static void viewDetails() {
     System.out.println();
     System.out.println("--- Your Details ---");
-    System.out.println("Name: " + name);
+    System.out.println("Full name: " + firstName + " " + middleName + " " + lastName);
     System.out.println("Email: " + email);
     System.out.println("Phone: " + phone);
+    System.out.println("Date of Birth: " + dob);
+    System.out.println("Country: " + country);
     System.out.println("Occupation: " + occupation);
     System.out.println("Income: £" + income);
     System.out.println("Postcode: " + postcode);
