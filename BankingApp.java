@@ -17,8 +17,8 @@ public class BankingApp {
 
   // Method: This is the main method which runs when the program starts / iterates
   // options to keep the program alive as long as the user desires.
-
   public static void main(String[] args) {
+    printBanner();
     createUser();
 
     String option = "";
@@ -29,6 +29,17 @@ public class BankingApp {
     }
 
     System.out.println("Thank you for banking with Omni Bank.");
+  }
+
+  // Method: This prints the Omni Bank logo as ASCII art when the program starts.
+  public static void printBanner() {
+    System.out.println();
+    System.out.println(" ██████  ███    ███ ███    ██ ██ ██████   █████  ███    ██ ██   ██ ");
+    System.out.println("██    ██ ████  ████ ████   ██ ██ ██   ██ ██   ██ ████   ██ ██  ██  ");
+    System.out.println("██    ██ ██ ████ ██ ██ ██  ██ ██ ██████  ███████ ██ ██  ██ █████   ");
+    System.out.println("██    ██ ██  ██  ██ ██  ██ ██ ██ ██   ██ ██   ██ ██  ██ ██ ██  ██  ");
+    System.out.println(" ██████  ██      ██ ██   ████ ██ ██████  ██   ██ ██   ████ ██   ██ ");
+    System.out.println();
   }
 
   // Method: This reads the user's menu choice and runs the matching action. The
