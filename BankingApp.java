@@ -25,30 +25,44 @@ public class BankingApp {
 
     while (!option.equals("q")) {
       printMenu();
-      checkMenuSelection();
+      option = handleMenuSelection();
     }
 
     System.out.println("Thank you for banking with Omni Bank.");
   }
 
-  public static void checkMenuSelection() {
-    String option = "";
-    option = scanner.nextLine().toLowerCase();
-    if (option.equals("o")) {
-      openAccount();
-    } else if (option.equals("d")) {
-      deposit();
-    } else if (option.equals("w")) {
-      withdraw();
-    } else if (option.equals("t")) {
-      transfer();
-    } else if (option.equals("x")) {
-      closeAccount();
-    } else if (option.equals("v")) {
-      viewDetails();
-    } else if (!option.equals("q")) {
-      System.out.println("Invalid option, please try again.");
+  // Method: This reads the user's menu choice and runs the matching action. The
+  // choice is returned so that main's loop can see when the user has chosen to
+  // quit.
+  public static String handleMenuSelection() {
+    String option = scanner.nextLine().toLowerCase();
+    switch (option) {
+      case "o":
+        openAccount();
+        break;
+      case "d":
+        deposit();
+        break;
+      case "w":
+        withdraw();
+        break;
+      case "t":
+        transfer();
+        break;
+      case "x":
+        closeAccount();
+        break;
+      case "v":
+        viewDetails();
+        break;
+      case "q":
+        // break the program / end as it is quit
+        break;
+      default:
+        System.out.println("Invalid option, please try again.");
+        break;
     }
+    return option;
   }
 
   public static void printMenu() {
@@ -58,8 +72,8 @@ public class BankingApp {
     System.out.println("D - Deposit");
     System.out.println("W - Withdraw");
     System.out.println("T - Transfer between accounts");
-    System.out.println("H - Transaction History");
-    System.out.println("C - Compound Interest Calculator");
+    System.out.println("H - Transaction history");
+    System.out.println("C - Compound interest calculator");
     System.out.println("X - Close an account");
     System.out.println("V - View your details");
     System.out.println("Q - Quit");
