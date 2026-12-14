@@ -15,6 +15,9 @@ public class BankingApp {
   public static String[] accountTypes = { "Current", "Savings", "Investment" };
   public static Account[] accounts = new Account[3];
 
+  // Method: This is the main method which runs when the program starts / iterates
+  // options to keep the program alive as long as the user desires.
+
   public static void main(String[] args) {
     createUser();
 
@@ -52,6 +55,11 @@ public class BankingApp {
     System.out.println("Thank you for banking with Omni Bank.");
   }
 
+  // Method: This is the createUser method which takes lots of information from
+  // the user, similarly to how brick and mortar banks such as Barclays and Lloyds
+  // do, in order to personalise the customer's experience and fulfil regulatory
+  // needs. All of the inputs here are then assigned to the variables declared in
+  // the BankingApp class
   public static void createUser() {
     System.out.println(
         "\nWe are about to ask you few personal questions in order to create a new user account with omnibank.\n\nThese are required to fulfill our regulatory obligations globally.");
@@ -78,6 +86,9 @@ public class BankingApp {
     System.out.println("\nThank you, " + firstName + ". Your profile has been created.");
   }
 
+  // Method: This is the readAmount method which, for each of the methods related
+  // to the transfer of money, for example deposit, withdraw and transfer, it will
+  // perform appropriate validation of that amount
   public static double readAmount() {
     while (true) {
       System.out.println("Enter an amount in £:");
@@ -94,6 +105,13 @@ public class BankingApp {
     }
   }
 
+  // Method: This is the chooseAccountType method which allows the user to choose
+  // which type of account for opening accounts / making transfers, this method is
+  // used within some of the other methods in this application. It simply reads
+  // the users choice using a Scanner and then applies that choice. It has
+  // appropriate error valudation, and automatically converts their choice to
+  // lowercase so that both a lowercase or uppercase character entry by the user
+  // will be accepted.
   public static int chooseAccountType() {
     while (true) {
       System.out.println("Which account? C - Current, S - Savings, I - Investment");
