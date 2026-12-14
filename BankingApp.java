@@ -24,35 +24,45 @@ public class BankingApp {
     String option = "";
 
     while (!option.equals("q")) {
-      System.out.println();
-      System.out.println("What would you like to do?");
-      System.out.println("O - Open an account");
-      System.out.println("D - Deposit");
-      System.out.println("W - Withdraw");
-      System.out.println("T - Transfer between accounts");
-      System.out.println("X - Close an account");
-      System.out.println("V - View your details");
-      System.out.println("Q - Quit");
-      option = scanner.nextLine().toLowerCase();
-
-      if (option.equals("o")) {
-        openAccount();
-      } else if (option.equals("d")) {
-        deposit();
-      } else if (option.equals("w")) {
-        withdraw();
-      } else if (option.equals("t")) {
-        transfer();
-      } else if (option.equals("x")) {
-        closeAccount();
-      } else if (option.equals("v")) {
-        viewDetails();
-      } else if (!option.equals("q")) {
-        System.out.println("Invalid option, please try again.");
-      }
+      printMenu();
+      checkMenuSelection();
     }
 
     System.out.println("Thank you for banking with Omni Bank.");
+  }
+
+  public static void checkMenuSelection() {
+    String option = "";
+    option = scanner.nextLine().toLowerCase();
+    if (option.equals("o")) {
+      openAccount();
+    } else if (option.equals("d")) {
+      deposit();
+    } else if (option.equals("w")) {
+      withdraw();
+    } else if (option.equals("t")) {
+      transfer();
+    } else if (option.equals("x")) {
+      closeAccount();
+    } else if (option.equals("v")) {
+      viewDetails();
+    } else if (!option.equals("q")) {
+      System.out.println("Invalid option, please try again.");
+    }
+  }
+
+  public static void printMenu() {
+    System.out.println();
+    System.out.println("What would you like to do?");
+    System.out.println("O - Open an account");
+    System.out.println("D - Deposit");
+    System.out.println("W - Withdraw");
+    System.out.println("T - Transfer between accounts");
+    System.out.println("H - Transaction History");
+    System.out.println("C - Compound Interest Calculator");
+    System.out.println("X - Close an account");
+    System.out.println("V - View your details");
+    System.out.println("Q - Quit");
   }
 
   // Method: This is the createUser method which takes lots of information from
