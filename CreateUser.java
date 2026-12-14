@@ -3,7 +3,6 @@
 // do, in order to personalise the customer's experience and fulfil regulatory
 // needs. All of the inputs here are then assigned to the variables declared in
 // the BankingApp class
-
 public class CreateUser {
   public static void createUser() {
     System.out.println(
@@ -18,15 +17,15 @@ public class CreateUser {
     BankingApp.email = BankingApp.scanner.nextLine();
     System.out.println("\nWhat is your phone number?");
     BankingApp.phone = BankingApp.scanner.nextLine();
-    System.out.println("\nWhat is your date of birth?");
+    System.out.println("\nWhat is your date of birth? (Format: DD/MM/YYYY)");
     BankingApp.dob = BankingApp.scanner.nextLine();
-    System.out.println("\nWhat is your country of nationality?");
+    System.out.println("\nWhat is your country of nationality? (Format: +441234567890)");
     BankingApp.country = BankingApp.scanner.nextLine();
     System.out.println("\nWhat is your occupation?");
     BankingApp.occupation = BankingApp.scanner.nextLine();
-    System.out.println("\nWhat is your income, in £ GBP?");
+    System.out.println("\nWhat is your income, in GBP? (Format: 45000)");
     BankingApp.income = BankingApp.scanner.nextLine();
-    System.out.println("\nWhat is your postcode?");
+    System.out.println("\nWhat is your postcode? (Format: WA14 9AL)");
     BankingApp.postcode = BankingApp.scanner.nextLine();
     System.out.println("\nThank you, " + BankingApp.firstName + ". Your profile has been created.");
   }

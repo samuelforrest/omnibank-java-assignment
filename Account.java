@@ -5,7 +5,6 @@ public class Account {
 
   public Account(String type, double openingBalance) {
     this.type = type;
-    // Give the account a random 6 digit account number
     this.accountNumber = (int) (Math.random() * 900000) + 100000;
     this.balance = openingBalance;
   }
@@ -26,7 +25,6 @@ public class Account {
     balance = balance + amount;
   }
 
-  // Returns false if there is not enough money in the account
   public boolean withdraw(double amount) {
     if (amount > balance) {
       return false;

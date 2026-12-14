@@ -1,4 +1,4 @@
-// Method
+// Method: 
 
 public class Deposit {
   public static void deposit() {
