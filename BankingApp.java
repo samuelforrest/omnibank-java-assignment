@@ -1,3 +1,16 @@
+// This is the Java file for the main BankingApp class
+// The order of the menu kind of dictates the order of the methods in this file
+
+// O - Open an account
+// D - Deposit
+// W - Withdraw
+// T - Transfer between accounts
+// H - Transaction history
+// C - Compound interest calculator
+// X - Close an accounts
+// V - View your details
+// Q - Quit the program
+
 import java.util.Scanner;
 
 public class BankingApp {
@@ -251,6 +264,13 @@ public class BankingApp {
     } else {
       System.out.println("Your account has not been closed.");
     }
+  }
+
+  public static void compoundInterestCalculator() {
+  }
+
+  public static void transactionHistory() {
+
   }
 
   public static void viewDetails() {
