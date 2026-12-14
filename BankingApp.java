@@ -53,27 +53,29 @@ public class BankingApp {
   }
 
   public static void createUser() {
-    System.out.println("What is your first name?");
+    System.out.println(
+        "\nWe are about to ask you few personal questions in order to create a new user account with omnibank.\n\nThese are required to fulfill our regulatory obligations globally.");
+    System.out.println("\nWhat is your first name?");
     firstName = scanner.nextLine();
-    System.out.println("What is your middle name?");
+    System.out.println("\nWhat is your middle name?");
     middleName = scanner.nextLine();
-    System.out.println("What is your last name?");
+    System.out.println("\nWhat is your last name?");
     lastName = scanner.nextLine();
-    System.out.println("What is your email address?");
+    System.out.println("\nWhat is your email address?");
     email = scanner.nextLine();
-    System.out.println("What is your phone number?");
+    System.out.println("\nWhat is your phone number?");
     phone = scanner.nextLine();
-    System.out.println("What is your date of birth?");
+    System.out.println("\nWhat is your date of birth?");
     dob = scanner.nextLine();
-    System.out.println("What is your country of nationality?");
+    System.out.println("\nWhat is your country of nationality?");
     country = scanner.nextLine();
-    System.out.println("What is your occupation?");
+    System.out.println("\nWhat is your occupation?");
     occupation = scanner.nextLine();
-    System.out.println("What is your income, in £ GBP?");
+    System.out.println("\nWhat is your income, in £ GBP?");
     income = scanner.nextLine();
-    System.out.println("What is your postcode?");
+    System.out.println("\nWhat is your postcode?");
     postcode = scanner.nextLine();
-    System.out.println("Thank you, " + firstName + ". Your profile has been created.");
+    System.out.println("\nThank you, " + firstName + ". Your profile has been created.");
   }
 
   public static double readAmount() {
