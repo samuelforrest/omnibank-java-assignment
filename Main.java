@@ -1,4 +1,4 @@
-// This is the Java file for the main BankingApp class
+// This is the Java file for the Main class, where the program starts
 // The order of the menu kind of dictates the order of the methods in this file
 
 // O - Open an account
@@ -13,7 +13,7 @@
 
 import java.util.Scanner;
 
-public class BankingApp {
+public class Main {
   public static Scanner scanner = new Scanner(System.in);
   public static String firstName = "";
   public static String middleName = "";

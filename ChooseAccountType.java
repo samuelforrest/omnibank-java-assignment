@@ -10,7 +10,7 @@ public class ChooseAccountType {
   public static int chooseAccountType() {
     while (true) {
       System.out.println("Which account? C - Current, S - Savings, I - Investment");
-      String choice = BankingApp.scanner.nextLine().toLowerCase();
+      String choice = Main.scanner.nextLine().toLowerCase();
       if (choice.equals("c")) {
         return 0;
       } else if (choice.equals("s")) {

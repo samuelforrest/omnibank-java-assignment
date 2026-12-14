@@ -4,7 +4,7 @@
 
 public class HandleMenuSelection {
   public static String handleMenuSelection() {
-    String option = BankingApp.scanner.nextLine().toLowerCase();
+    String option = Main.scanner.nextLine().toLowerCase();
     switch (option) {
       case "o":
         OpenAccount.openAccount();

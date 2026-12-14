@@ -6,7 +6,7 @@ public class ReadAmount {
   public static double readAmount() {
     while (true) {
       System.out.println("Enter an amount in £:");
-      String input = BankingApp.scanner.nextLine();
+      String input = Main.scanner.nextLine();
       try {
         double amount = Double.parseDouble(input);
         if (amount >= 0) {

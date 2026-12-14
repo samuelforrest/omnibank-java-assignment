@@ -3,13 +3,13 @@
 public class OpenAccount {
   public static void openAccount() {
     int index = ChooseAccountType.chooseAccountType();
-    if (BankingApp.accounts[index] != null) {
-      System.out.println("You already have a " + BankingApp.accountTypes[index] + " account.");
+    if (Main.accounts[index] != null) {
+      System.out.println("You already have a " + Main.accountTypes[index] + " account.");
       return;
     }
     System.out.println("How much would you like to deposit to start with?");
     double amount = ReadAmount.readAmount();
-    BankingApp.accounts[index] = new Account(BankingApp.accountTypes[index], amount);
-    System.out.println("Account opened: " + BankingApp.accounts[index]);
+    Main.accounts[index] = new Account(Main.accountTypes[index], amount);
+    System.out.println("Account opened: " + Main.accounts[index]);
   }
 }
