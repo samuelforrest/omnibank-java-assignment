@@ -1,0 +1,17 @@
+// Method:
+
+public class PrintMenu {
+  public static void printMenu() {
+    System.out.println();
+    System.out.println("What would you like to do?");
+    System.out.println("O - Open an account");
+    System.out.println("D - Deposit");
+    System.out.println("W - Withdraw");
+    System.out.println("T - Transfer between accounts");
+    System.out.println("H - Transaction history");
+    System.out.println("C - Compound interest calculator");
+    System.out.println("X - Close an account");
+    System.out.println("V - View your details");
+    System.out.println("Q - Quit");
+  }
+}

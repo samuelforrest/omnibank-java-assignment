@@ -1,0 +1,36 @@
+// Method: This reads the user's menu choice and runs the matching action. The
+// choice is returned so that main's loop can see when the user has chosen to
+// quit.
+
+public class HandleMenuSelection {
+  public static String handleMenuSelection() {
+    String option = BankingApp.scanner.nextLine().toLowerCase();
+    switch (option) {
+      case "o":
+        OpenAccount.openAccount();
+        break;
+      case "d":
+        Deposit.deposit();
+        break;
+      case "w":
+        Withdraw.withdraw();
+        break;
+      case "t":
+        Transfer.transfer();
+        break;
+      case "x":
+        CloseAccount.closeAccount();
+        break;
+      case "v":
+        ViewDetails.viewDetails();
+        break;
+      case "q":
+        // break the program / end as it is quit
+        break;
+      default:
+        System.out.println("Invalid option, please try again.");
+        break;
+    }
+    return option;
+  }
+}
