@@ -18,7 +18,7 @@ import omnibank.Main;
 public class CreateUser {
   public static void createUser() {
     System.out.println(
-        "\nWe are about to ask you few personal questions in order to create a new user account with omnibank.\n\nThese are required to fulfill our regulatory obligations globally.");
+        "\nWe are about to ask you few personal questions in order to create a new user account with omnibank.\n\nThese are required to fulfill our regulatory obligations globally.\n\nThese details are stored locally and deleted when the program is quit.");
 
     // First name: letters only, 1 to 49 characters (under 50).
     boolean valid = false;

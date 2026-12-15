@@ -5,7 +5,9 @@ package omnibank.model;
 public class Account {
   private String type;
   private int accountNumber;
-  private double balance;
+  // protected so subclasses (e.g. CurrentAccount) can apply their own withdrawal
+  // rules, while other classes still have to use deposit / withdraw
+  protected double balance;
 
   public Account(String type, double openingBalance) {
     this.type = type;

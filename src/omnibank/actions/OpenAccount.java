@@ -7,6 +7,7 @@ import omnibank.Main;
 import omnibank.input.ChooseAccountType;
 import omnibank.input.ReadAmount;
 import omnibank.model.Account;
+import omnibank.model.CurrentAccount;
 
 public class OpenAccount {
   public static void openAccount() {
@@ -22,8 +23,13 @@ public class OpenAccount {
     System.out.println("How much would you like to deposit to start with?");
     // Use the method readAmount for verification of amount
     double amount = ReadAmount.readAmount();
-    // Add the account to the model
-    Main.accounts[index] = new Account(Main.accountTypes[index], amount);
+    // Index 0 is Current, which gets its own
+    // subclass with an overdraft; the other types use the standard Account rules
+    if (index == 0) {
+      Main.accounts[index] = new CurrentAccount(amount);
+    } else {
+      Main.accounts[index] = new Account(Main.accountTypes[index], amount);
+    }
     // Say which account the user opened
     System.out.println("Account opened: " + Main.accounts[index]);
   }

@@ -10,33 +10,17 @@ public class PrintBanner {
 
     System.out.println(BLUE);
 
-    System.out.println("  ===============================================================");
-    System.out.println("  ");
-    System.out.println("   ██████  ███    ███ ███    ██ ██ ██████   █████  ███    ██ ██   ██");
-    System.out.println("  ██    ██ ████  ████ ████   ██ ██ ██   ██ ██   ██ ████   ██ ██  ██");
-    System.out.println("  ██    ██ ██ ████ ██ ██ ██  ██ ██ ██████  ███████ ██ ██  ██ █████");
-    System.out.println("  ██    ██ ██  ██  ██ ██  ██ ██ ██ ██   ██ ██   ██ ██  ██ ██ ██  ██");
-    System.out.println("   ██████  ██      ██ ██   ████ ██ ██████  ██   ██ ██   ████ ██   ██");
-    System.out.println("  ");
-    System.out.println("  ===============================================================");
-    System.out.println("                         OUR SERVICES");
-    System.out.println("  ===============================================================");
+    System.out.println("===============================================================");
+    System.out.println("");
+    System.out.println("██████  ███    ███ ███    ██ ██ ██████   █████  ███    ██ ██   ██");
+    System.out.println("██    ██ ████  ████ ████   ██ ██ ██   ██ ██   ██ ████   ██ ██  ██");
+    System.out.println("██    ██ ██ ████ ██ ██ ██  ██ ██ ██████  ███████ ██ ██  ██ █████");
+    System.out.println("██    ██ ██  ██  ██ ██  ██ ██ ██ ██   ██ ██   ██ ██  ██ ██ ██  ██");
+    System.out.println(" ██████  ██      ██ ██   ████ ██ ██████  ██   ██ ██   ████ ██   ██");
     System.out.println();
-    System.out.println("       [01]  ACCOUNT MANAGEMENT");
-    System.out.println("             Open, close and view your accounts");
-    System.out.println();
-    System.out.println("       [02]  MONEY TRANSFERS");
-    System.out.println("             Send and receive money between your accounts easily.");
-    System.out.println();
-    System.out.println("       [03]  TRANSACTION HISTORY");
-    System.out.println("             Review and track your spending.");
-    System.out.println();
-    System.out.println("       [04]  COMPOUND INTEREST CALCULATIONS");
-    System.out.println("             Predict the returns on your investments.");
-    System.out.println();
-    System.out.println("  ===============================================================");
-    System.out.println("              SECURE  |  SIMPLE  |  ACCESSIBLE");
-    System.out.println("  ===============================================================");
+    System.out.println("===============================================================");
+    System.out.println("                 THE BANK FOR THE PEOPLE");
+    System.out.println("===============================================================");
 
     System.out.println(RESET);
   }
