@@ -1,15 +1,16 @@
-package omnibank;
-
 // This is the Java file for the Main class, where the program is ultimately run
 
+package omnibank;
+
+import java.util.Scanner;
 import omnibank.actions.CreateUser;
 import omnibank.input.HandleMenuSelection;
-import java.util.Scanner;
 import omnibank.model.Account;
 import omnibank.ui.PrintBanner;
 import omnibank.ui.PrintMenu;
 
 public class Main {
+  // Stores all of the variables
   public static Scanner scanner = new Scanner(System.in);
   public static String firstName = "";
   public static String middleName = "";
@@ -27,11 +28,14 @@ public class Main {
   // Method: This is the main method which runs when the program starts / iterates
   // options to keep the program alive as long as the user desires.
   public static void main(String[] args) {
+    // When the program starts, these two methods must always run
     PrintBanner.printBanner();
     CreateUser.createUser();
 
     String option = "";
 
+    // The menu is iterated as is constantly used to control program flow by the
+    // user's own discrecion
     while (!option.equals("q")) {
       PrintMenu.printMenu();
       option = HandleMenuSelection.handleMenuSelection();
