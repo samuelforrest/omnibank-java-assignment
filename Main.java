@@ -1,15 +1,4 @@
-// This is the Java file for the Main class, where the program starts
-// The order of the menu kind of dictates the order of the methods in this file
-
-// O - Open an account
-// D - Deposit
-// W - Withdraw
-// T - Transfer between accounts
-// H - Transaction history
-// C - Compound interest calculator
-// X - Close an accounts
-// V - View your details
-// Q - Quit the program
+// This is the Java file for the Main class, where the program is ultimately run
 
 import java.util.Scanner;
 
