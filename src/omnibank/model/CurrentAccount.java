@@ -3,9 +3,9 @@ package omnibank.model;
 public class CurrentAccount extends Account {
   private int overdraftLimit;
 
-  public CurrentAccount(String type, int accountNumber, double balance){
-    super(type)
-    super(accountNumber)
-    super(balance)
+  // only the opening balance is needed, as a CurrentAccount always knows its own
+  // type.
+  public CurrentAccount(double openingBalance) {
+    super("Current", openingBalance);
   }
 }
