@@ -25,7 +25,7 @@ public class CompoundInterestCalculator {
           break;
         }
         System.out.println("The yearly return must be between 0 and 100.");
-      } catch (NumberFormatException e) {
+      } catch (NumberFormatException e) { // standard java function to output error if number not valid
         System.out.println("That is not a valid number.");
       }
     }
@@ -42,7 +42,7 @@ public class CompoundInterestCalculator {
           break;
         }
         System.out.println("The number of years must be between 1 and 100.");
-      } catch (NumberFormatException e) {
+      } catch (NumberFormatException e) { // standard java function to output error if number not valid
         System.out.println("That is not a valid whole number.");
       }
     }
