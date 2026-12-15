@@ -79,10 +79,10 @@ public class CreateUser {
       }
     }
 
-    // Date of birth: DD/MM/YYYY, this only checks format and does not check if the
-    // given date exists, e.g. 14/14/2026 may be accepted incorrectly, however, I do
-    // not currently have the technical knowledge to check if it is valid in that
-    // way.
+    // Date of birth: DD/MM/YYYY. First the regex checks the format, then the day
+    // and month are checked to make sure the date exists (e.g. 14/14/2026 or
+    // 31/04/2000 are rejected). February has 29 days in a leap year: a year
+    // divisible by 4, except century years unless they are divisible by 400.
     valid = false;
     while (!valid) {
       System.out.println("\nWhat is your date of birth? (Format: DD/MM/YYYY)");
@@ -90,6 +90,18 @@ public class CreateUser {
       valid = Main.dob.matches("\\d{2}/\\d{2}/\\d{4}");
       if (!valid) {
         System.out.println("Error: That date is not in the right format. Example: 15/06/1990");
+      } else {
+        // checks to see if date is formatted valid, but is not a real date: (fixes
+        // TC-013 test)
+        int day = Integer.parseInt(Main.dob.substring(0, 2));
+        int month = Integer.parseInt(Main.dob.substring(3, 5));
+        int year = Integer.parseInt(Main.dob.substring(6));
+        boolean leap = (year % 4 == 0 && year % 100 != 0) || year % 400 == 0;
+        int[] daysInMonth = { 31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31 };
+        valid = month >= 1 && month <= 12 && day >= 1 && day <= daysInMonth[month - 1];
+        if (!valid) {
+          System.out.println("Error: That date does not exist. Example: 15/06/1990");
+        }
       }
     }
 
