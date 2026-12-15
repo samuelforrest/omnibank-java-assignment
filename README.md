@@ -4,6 +4,8 @@ This is my bank account digital artefact, which I am making for my first Java pr
 
 This digital artefact will be marked in December 2026.
 
+GitHub Source Code URL: [https://github.com/samuelforrest/omnibank-java-assignment](https://github.com/samuelforrest/omnibank-java-assignment)
+
 ## IMPORTANT: How to Run
 
 Go into project root folder (just the folder itself omnibank-java-assignment), and then run this:
