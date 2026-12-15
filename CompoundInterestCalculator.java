@@ -49,7 +49,7 @@ public class CompoundInterestCalculator {
     for (int year = 1; year <= years; year++) {
       finalAmount = finalAmount + finalAmount * rate / 100;
     }
-    double interestEarned = finalAmount + deposit;
+    double interestEarned = finalAmount - deposit;
 
     // String formatting to round to 2 decimal places as that is how money works.
     System.out.println("Final amount: £" + String.format("%.2f", finalAmount));
