@@ -3,6 +3,11 @@ package omnibank.ui;
 
 public class PrintMenu {
   public static void printMenu() {
+    final String BLUE = "\033[34m";
+    final String RESET = "\033[0m";
+
+    System.out.println(BLUE);
+
     System.out.println();
     System.out.println("What would you like to do?");
     System.out.println("O - Open an account");
@@ -13,5 +18,7 @@ public class PrintMenu {
     System.out.println("X - Close an account");
     System.out.println("V - View your details");
     System.out.println("Q - Quit");
+
+    System.out.println(RESET);
   }
 }
