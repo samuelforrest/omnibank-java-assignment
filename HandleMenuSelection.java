@@ -18,6 +18,9 @@ public class HandleMenuSelection {
       case "t":
         Transfer.transfer();
         break;
+      case "c":
+        CompoundInterestCalculator.compoundInterestCalculator();
+        break;
       case "x":
         CloseAccount.closeAccount();
         break;
