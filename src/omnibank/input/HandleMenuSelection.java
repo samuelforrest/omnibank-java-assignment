@@ -1,17 +1,17 @@
-package input;
+package omnibank.input;
 // Method: This reads the user's menu choice and runs the matching action. The
 
 // choice is returned so that main's loop can see when the user has chosen to
 // quit.
 
-import Main;
-import actions.CloseAccount;
-import actions.CompoundInterestCalculator;
-import actions.Deposit;
-import actions.OpenAccount;
-import actions.Transfer;
-import actions.ViewDetails;
-import actions.Withdraw;
+import omnibank.Main;
+import omnibank.actions.CloseAccount;
+import omnibank.actions.CompoundInterestCalculator;
+import omnibank.actions.Deposit;
+import omnibank.actions.OpenAccount;
+import omnibank.actions.Transfer;
+import omnibank.actions.Withdraw;
+import omnibank.ui.ViewDetails;
 
 public class HandleMenuSelection {
   public static String handleMenuSelection() {

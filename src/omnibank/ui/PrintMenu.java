@@ -1,4 +1,4 @@
-package ui;
+package omnibank.ui;
 // Method:
 
 public class PrintMenu {

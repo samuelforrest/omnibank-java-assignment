@@ -1,4 +1,4 @@
-package actions;
+package omnibank.actions;
 // Method: This is the createUser method which takes lots of information from
 
 // the user, similarly to how brick and mortar banks such as Barclays and Lloyds
@@ -13,7 +13,7 @@ package actions;
 //   +         means the thing before it must appear at least once
 //   ?         means the thing before it is optional
 
-import Main;
+import omnibank.Main;
 
 public class CreateUser {
   public static void createUser() {

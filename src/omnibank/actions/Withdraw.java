@@ -1,9 +1,9 @@
-package actions;
+package omnibank.actions;
 // Method:
 
-import ReadAmount;
-import input.ChooseOpenAccount;
-import model.Account;
+import omnibank.input.ReadAmount;
+import omnibank.input.ChooseOpenAccount;
+import omnibank.model.Account;
 
 public class Withdraw {
   public static void withdraw() {

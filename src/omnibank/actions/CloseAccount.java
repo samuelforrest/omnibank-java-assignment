@@ -1,8 +1,8 @@
-package actions;
+package omnibank.actions;
 // Method:
 
-import Main;
-import input.ChooseAccountType;
+import omnibank.Main;
+import omnibank.input.ChooseAccountType;
 
 public class CloseAccount {
   public static void closeAccount() {

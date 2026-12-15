@@ -1,11 +1,11 @@
-package actions;
+package omnibank.actions;
 // Method: this is the compound interest calculator. The user enters an initial
 
 // deposit, a rate of return per year and the number of years, and the method
 // shows how much the deposit grows to.
 
-import Main;
-import ReadAmount;
+import omnibank.Main;
+import omnibank.input.ReadAmount;
 
 public class CompoundInterestCalculator {
 

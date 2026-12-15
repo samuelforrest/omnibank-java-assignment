@@ -1,8 +1,8 @@
-package input;
+package omnibank.input;
 // Method: 
 
-import Main;
-import model.Account;
+import omnibank.Main;
+import omnibank.model.Account;
 
 public class ChooseOpenAccount {
   public static Account chooseOpenAccount() {

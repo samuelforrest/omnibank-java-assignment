@@ -1,7 +1,7 @@
-package actions;
+package omnibank.ui;
 // Method:
 
-import Main;
+import omnibank.Main;
 
 public class ViewDetails {
   public static void viewDetails() {

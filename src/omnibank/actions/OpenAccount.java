@@ -1,10 +1,10 @@
-package actions;
+package omnibank.actions;
 // Method:
 
-import Main;
-import ReadAmount;
-import input.ChooseAccountType;
-import model.Account;
+import omnibank.Main;
+import omnibank.input.ReadAmount;
+import omnibank.input.ChooseAccountType;
+import omnibank.model.Account;
 
 public class OpenAccount {
   public static void openAccount() {

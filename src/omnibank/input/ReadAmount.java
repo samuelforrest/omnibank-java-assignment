@@ -1,3 +1,7 @@
+package omnibank.input;
+
+import omnibank.Main;
+
 // Method: This is the readAmount method which, for each of the methods related
 // to the transfer of money, for example deposit, withdraw and transfer, it will
 // perform appropriate validation of that amount

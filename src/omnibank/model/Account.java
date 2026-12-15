@@ -1,4 +1,4 @@
-package model;
+package omnibank.model;
 
 public class Account {
   private String type;

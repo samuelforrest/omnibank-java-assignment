@@ -1,11 +1,13 @@
+package omnibank;
+
 // This is the Java file for the Main class, where the program is ultimately run
 
-import actions.CreateUser;
-import input.HandleMenuSelection;
+import omnibank.actions.CreateUser;
+import omnibank.input.HandleMenuSelection;
 import java.util.Scanner;
-import model.Account;
-import ui.PrintBanner;
-import ui.PrintMenu;
+import omnibank.model.Account;
+import omnibank.ui.PrintBanner;
+import omnibank.ui.PrintMenu;
 
 public class Main {
   public static Scanner scanner = new Scanner(System.in);
