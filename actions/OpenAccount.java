@@ -1,4 +1,10 @@
+package actions;
 // Method:
+
+import Main;
+import ReadAmount;
+import input.ChooseAccountType;
+import model.Account;
 
 public class OpenAccount {
   public static void openAccount() {

@@ -1,4 +1,8 @@
+package actions;
 // Method:
+
+import Main;
+import input.ChooseAccountType;
 
 public class CloseAccount {
   public static void closeAccount() {

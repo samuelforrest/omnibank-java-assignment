@@ -1,3 +1,4 @@
+package ui;
 // Method:
 
 public class PrintMenu {

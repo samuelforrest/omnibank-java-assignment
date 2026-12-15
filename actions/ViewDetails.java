@@ -1,4 +1,7 @@
+package actions;
 // Method:
+
+import Main;
 
 public class ViewDetails {
   public static void viewDetails() {

@@ -1,6 +1,17 @@
+package input;
 // Method: This reads the user's menu choice and runs the matching action. The
+
 // choice is returned so that main's loop can see when the user has chosen to
 // quit.
+
+import Main;
+import actions.CloseAccount;
+import actions.CompoundInterestCalculator;
+import actions.Deposit;
+import actions.OpenAccount;
+import actions.Transfer;
+import actions.ViewDetails;
+import actions.Withdraw;
 
 public class HandleMenuSelection {
   public static String handleMenuSelection() {

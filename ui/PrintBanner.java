@@ -1,3 +1,4 @@
+package ui;
 // Method: This prints the Omni Bank logo in blue ASCII art when the program starts
 
 public class PrintBanner {

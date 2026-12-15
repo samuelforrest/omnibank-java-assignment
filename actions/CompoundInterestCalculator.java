@@ -1,6 +1,11 @@
+package actions;
 // Method: this is the compound interest calculator. The user enters an initial
+
 // deposit, a rate of return per year and the number of years, and the method
 // shows how much the deposit grows to.
+
+import Main;
+import ReadAmount;
 
 public class CompoundInterestCalculator {
 

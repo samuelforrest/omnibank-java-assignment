@@ -1,4 +1,9 @@
+package actions;
 // Method:
+
+import ReadAmount;
+import input.ChooseOpenAccount;
+import model.Account;
 
 public class Transfer {
   public static void transfer() {

@@ -1,4 +1,6 @@
+package actions;
 // Method: This is the createUser method which takes lots of information from
+
 // the user, similarly to how brick and mortar banks such as Barclays and Lloyds
 // do, in order to personalise the customer's experience and fulfil regulatory
 // needs. All of the inputs here are then assigned to the variables declared in
@@ -10,6 +12,8 @@
 //   {1,49}    means the thing before it must appear 1 to 49 times
 //   +         means the thing before it must appear at least once
 //   ?         means the thing before it is optional
+
+import Main;
 
 public class CreateUser {
   public static void createUser() {
