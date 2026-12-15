@@ -8,7 +8,6 @@ public class PrintMenu {
     System.out.println("D - Deposit");
     System.out.println("W - Withdraw");
     System.out.println("T - Transfer between accounts");
-    System.out.println("H - Transaction history");
     System.out.println("C - Compound interest calculator");
     System.out.println("X - Close an account");
     System.out.println("V - View your details");
