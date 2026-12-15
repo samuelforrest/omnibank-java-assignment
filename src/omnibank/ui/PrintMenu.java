@@ -1,5 +1,5 @@
+// Method: UI method to print the menu the user selects from
 package omnibank.ui;
-// Method:
 
 public class PrintMenu {
   public static void printMenu() {

@@ -1,5 +1,6 @@
+// Method: Allows the user to choose their open account, takes the index 
+// number from chooseAccountType, which is 0, 1 or 2 depending on account selected
 package omnibank.input;
-// Method: 
 
 import omnibank.Main;
 import omnibank.model.Account;

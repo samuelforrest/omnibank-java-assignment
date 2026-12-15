@@ -1,5 +1,5 @@
+// Method: UI method to display the users data
 package omnibank.ui;
-// Method:
 
 import omnibank.Main;
 

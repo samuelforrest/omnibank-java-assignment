@@ -1,4 +1,3 @@
-package omnibank.input;
 // Method: This is the chooseAccountType method which allows the user to choose
 
 // which type of account for opening accounts / making transfers, this method is
@@ -7,6 +6,7 @@ package omnibank.input;
 // appropriate error valudation, and automatically converts their choice to
 // lowercase so that both a lowercase or uppercase character entry by the user
 // will be accepted.
+package omnibank.input;
 
 import omnibank.Main;
 

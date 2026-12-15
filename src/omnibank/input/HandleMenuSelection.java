@@ -1,8 +1,8 @@
-package omnibank.input;
 // Method: This reads the user's menu choice and runs the matching action. The
 
 // choice is returned so that main's loop can see when the user has chosen to
 // quit.
+package omnibank.input;
 
 import omnibank.Main;
 import omnibank.actions.CloseAccount;
