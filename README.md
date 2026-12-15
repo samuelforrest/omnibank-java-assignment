@@ -4,6 +4,15 @@ This is my bank account digital artefact, which I am making for my first Java pr
 
 This digital artefact will be marked in December 2026.
 
+## IMPORTANT: How to Run
+
+Go into project root folder (just the folder itself omnibank-java-assignment), and then run this:
+
+```
+javac -d out $(find src -name "*.java")
+java -cp out omnibank.Main
+```
+
 ## Instructions for Digital Artefact
 
 ### Assignments
@@ -78,20 +87,3 @@ My idea for the digital artefact is a bank account system in Java. It will allow
 - Transfer money from savings account to current account
 - Log transactions in and out, such as income and expenses
 - View compound interest predictions
-
-## How to Run
-
-From the project root folder:
-
-```
-javac -d out $(find src -name "*.java")
-java -cp out omnibank.Main
-```
-
-## Package Structure
-
-- `omnibank` – `Main`, the entry point that starts the program
-- `omnibank.model` – classes that hold the bank's data (`Account`)
-- `omnibank.actions` – things the user can do that change data (open, close, deposit, withdraw, transfer, create user, compound interest)
-- `omnibank.input` – reading and validating what the user types, including the menu choice
-- `omnibank.ui` – printing to the screen and the menu
