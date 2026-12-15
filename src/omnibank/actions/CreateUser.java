@@ -6,7 +6,7 @@ package omnibank.actions;
 // needs. All of the inputs here are then assigned to the variables declared in
 // the Main class.
 //
-// While loop & String.matches check with regex to check if the string matches a regular expression
+// While loop & String.matches check with regex (regular expression) to check if the string matches a regular expression
 //   [A-Za-z]  means any one letter, upper or lower case
 //   \\d       means any one digit (0-9)
 //   {1,49}    means the thing before it must appear 1 to 49 times
@@ -142,6 +142,8 @@ public class CreateUser {
         System.out.println("Error: That postcode is not in the right format. Example: WA14 9AL");
       }
     }
+
+    // References user's first name to increase personalisation
 
     System.out.println("\nThank you, " + Main.firstName + ". Your profile has been created.");
   }
