@@ -23,9 +23,7 @@ javac -d out $(find src -name "*.java")
 java -cp out omnibank.Main
 ```
 
-The `find` command works on macOS and Linux. On Windows, use Git Bash or WSL, or open the project in an IDE and run `omnibank.Main`.
-
-The banner and menu use ANSI colour codes. Most terminals show them as blue text, but some older Windows consoles show the codes instead.
+The `find` command works on macOS and Linux. On Windows, open the project in an IDE and run `omnibank.Main`.
 
 ## Main Features / Menu
 
