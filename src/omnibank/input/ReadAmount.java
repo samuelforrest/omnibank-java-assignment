@@ -13,10 +13,14 @@ public class ReadAmount {
       String input = Main.scanner.nextLine();
       try {
         double amount = Double.parseDouble(input);
-        if (amount >= 0) {
+        if (amount < 0) {
+          System.out.println("The amount cannot be negative.");
+        } else if (amount != Math.round(amount * 100) / 100.0) {
+          // Fixes failed test and only allows 2 decimal places due to nature of money
+          System.out.println("The amount can only have up to 2 decimal places. Example: 25.50");
+        } else {
           return amount;
         }
-        System.out.println("The amount cannot be negative.");
       } catch (NumberFormatException e) {
         System.out.println("That is not a valid number.");
       }

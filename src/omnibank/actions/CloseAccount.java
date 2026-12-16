@@ -15,6 +15,13 @@ public class CloseAccount {
       System.out.println("You do not have a " + Main.accountTypes[index] + " account.");
       return;
     }
+    // An overdrawn account cannot be closed, otherwise the negative balance would
+    // be "paid out" and the overdraft debt would disappear (fixes TC-052 test).
+    // The user must pay it off first, e.g. by a deposit or transfer.
+    if (Main.accounts[index].getBalance() < 0) {
+      System.out.println("Your " + Main.accounts[index] + " is overdrawn. Please pay off the overdraft before closing it.");
+      return;
+    }
     // If succeeded in selection, there is a confirmation message sent to user which
     // also references the account which they selected using chooseAccountType
     // method earlier.

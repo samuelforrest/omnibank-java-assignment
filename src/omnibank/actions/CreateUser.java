@@ -13,6 +13,7 @@ package omnibank.actions;
 //   +         means the thing before it must appear at least once
 //   ?         means the thing before it is optional
 
+import java.time.LocalDate;
 import omnibank.Main;
 
 public class CreateUser {
@@ -101,6 +102,12 @@ public class CreateUser {
         valid = month >= 1 && month <= 12 && day >= 1 && day <= daysInMonth[month - 1];
         if (!valid) {
           System.out.println("Error: That date does not exist. Example: 15/06/1990");
+        } else if (LocalDate.of(year, month, day).isAfter(LocalDate.now())) {
+          // the date is real, but nobody can be born after today (fixes TC-062
+          // test). LocalDate is only created here, once the date is known to exist,
+          // because LocalDate.of throws an error for dates like 31/04/2000
+          valid = false;
+          System.out.println("Error: Your date of birth cannot be in the future.");
         }
       }
     }
