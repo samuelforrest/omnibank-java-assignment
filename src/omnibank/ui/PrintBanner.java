@@ -5,6 +5,7 @@ public class PrintBanner {
 
   public static void printBanner() {
 
+    // ANSI Colouring
     final String BLUE = "\033[34m";
     final String RESET = "\033[0m";
 

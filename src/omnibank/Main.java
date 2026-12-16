@@ -10,7 +10,7 @@ import omnibank.ui.PrintBanner;
 import omnibank.ui.PrintMenu;
 
 public class Main {
-  // Stores all of the variables
+  // Stores all of the variables for the account and user creation
   public static Scanner scanner = new Scanner(System.in);
   public static String firstName = "";
   public static String middleName = "";
@@ -35,12 +35,13 @@ public class Main {
     String option = "";
 
     // The menu is iterated as is constantly used to control program flow by the
-    // user's own discrecion
+    // user's own discretion
     while (!option.equals("q")) {
       PrintMenu.printMenu();
       option = HandleMenuSelection.handleMenuSelection();
     }
 
+    // Thank you message to be nice
     System.out.println("Thank you for banking with Omni Bank.");
   }
 }

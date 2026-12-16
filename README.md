@@ -1,8 +1,10 @@
 # Omni Bank – Digital Artefact
 
-Omni Bank is a console-based banking app written in Java. I made it for my first Java programming assignment (6G4Z0044 Introduction to Programming, 2CWK50 Digital Artefact), as part of my degree apprenticeship with Manchester Metropolitan University and Barclays.
+**IMPORTANT** LAST EDIT TO THIS GIT REPO WILL BE 16/12/2026 at 21:00!!
 
-GitHub source code: [https://github.com/samuelforrest/omnibank-java-assignment](https://github.com/samuelforrest/omnibank-java-assignment)
+Omni Bank is a console-based banking app I wrote in Java. I made it for my first Java programming assignment (6G4Z0044 Introduction to Programming, 2CWK50 Digital Artefact), as part of my degree apprenticeship with Manchester Metropolitan University and Barclays.
+
+**IMPORTANT: GitHub source code**: [https://github.com/samuelforrest/omnibank-java-assignment](https://github.com/samuelforrest/omnibank-java-assignment)
 
 ## What's in this submission
 
@@ -12,7 +14,7 @@ GitHub source code: [https://github.com/samuelforrest/omnibank-java-assignment](
 | `test-cases.xlsx`                    | The test plan, with expected and actual results |
 | `self-assesment-samuel-forrest.docx` | My self-assessment against the mark scheme      |
 | `README.md`                          | This file                                       |
-| `assignment-brief.pdf`               | The assignment brief, for reference             |
+| `assignment-brief.pdf`               | The assignment brief, for personal reference    |
 
 ## How to run
 
@@ -27,7 +29,7 @@ The `find` command works on macOS and Linux. On Windows, open the project in an 
 
 ## Main Features / Menu
 
-The program first gathers lots of the user's personal informaton as a bank would.
+The program first gathers lots of the user's personal information as a bank would.
 
 | Key | Option                       |
 | --- | ---------------------------- |
@@ -76,7 +78,7 @@ The program first gathers lots of the user's personal informaton as a bank would
 | Coloured console output           | `PrintBanner`, `PrintMenu`   |
 | Git version control               | Commit history on GitHub     |
 
-## Project Strucutre
+## Project Structure
 
 ```
 src/omnibank/

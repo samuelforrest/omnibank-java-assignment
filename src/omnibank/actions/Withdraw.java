@@ -1,5 +1,5 @@
 // Method: Withdraw allows the user to take money out of an account. 
-// (The money effectively dissapaers from the program and taken in real life)
+// (The money effectively disappears from the program and taken in real life)
 package omnibank.actions;
 
 import omnibank.input.ChooseOpenAccount;

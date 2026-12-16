@@ -19,7 +19,7 @@ public class Transfer {
     if (to == null) {
       return;
     }
-    // They may accidently select to the same open account (e.g. curren to current )
+    // They may accidentally select the same open account (e.g. current to current)
     // and that is impossible
     if (from == to) {
       System.out.println("You cannot transfer to the same account.");

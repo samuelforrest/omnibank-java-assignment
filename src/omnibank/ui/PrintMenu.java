@@ -3,6 +3,8 @@ package omnibank.ui;
 
 public class PrintMenu {
   public static void printMenu() {
+
+    // Colouring
     final String BLUE = "\033[34m";
     final String RESET = "\033[0m";
 

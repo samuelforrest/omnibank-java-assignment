@@ -1,4 +1,4 @@
-// Method: UI method to display the users data
+// Method: UI method to display the users data to prove input was successful
 package omnibank.ui;
 
 import omnibank.Main;
@@ -20,6 +20,8 @@ public class ViewDetails {
 
     boolean hasAccount = false;
 
+    // Loop through every account slot and print the ones that are open.
+    // hasAccount records whether at least one account was printed.
     for (int i = 0; i < Main.accounts.length; i++) {
       if (Main.accounts[i] != null) {
         System.out.println(Main.accounts[i]);

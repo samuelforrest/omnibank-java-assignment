@@ -30,7 +30,7 @@ public class CompoundInterestCalculator {
       }
     }
 
-    // read the number of years as a whole number which must be between 0 to 100
+    // read the number of years as a whole number which must be between 1 and 100
     // inclusive.
     int years;
     while (true) {
@@ -47,9 +47,8 @@ public class CompoundInterestCalculator {
       }
     }
 
-    // recursively loopingly add one year's interest at a time, so each year earns
-    // interest on the
-    // interest from the years before which is what compound interest does
+    // loop to add one year's interest at a time, so each year earns interest
+    // on the interest from the years before, which is what compound interest does
     double finalAmount = deposit;
     for (int year = 1; year <= years; year++) {
       finalAmount = finalAmount + finalAmount * rate / 100;
