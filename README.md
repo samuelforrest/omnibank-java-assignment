@@ -1,35 +1,35 @@
-# Omni Bank Account Digital Artefact
+# Omni Bank – Digital Artefact
 
-This is my bank account digital artefact, which I am making for my first Java programming assignment as part of my degree apprenticeship with Manchester Metropolitan University and Barclays.
+Omni Bank is a console-based banking app written in Java. I made it for my first Java programming assignment (6G4Z0044 Introduction to Programming, 2CWK50 Digital Artefact), as part of my degree apprenticeship with Manchester Metropolitan University and Barclays.
 
-This digital artefact will be marked in December 2026.
+GitHub source code: [https://github.com/samuelforrest/omnibank-java-assignment](https://github.com/samuelforrest/omnibank-java-assignment)
 
-GitHub Source Code URL: [https://github.com/samuelforrest/omnibank-java-assignment](https://github.com/samuelforrest/omnibank-java-assignment)
+## What's in this submission
 
-## About the program
+| File / folder                        | What it is                                      |
+| ------------------------------------ | ----------------------------------------------- |
+| `src/omnibank/`                      | All of the Java source code                     |
+| `test-cases.xlsx`                    | The test plan, with expected and actual results |
+| `self-assesment-samuel-forrest.docx` | My self-assessment against the mark scheme      |
+| `README.md`                          | This file                                       |
+| `assignment-brief.pdf`               | The assignment brief, for reference             |
 
-Omni Bank is a console-based banking app written in Java, everything is local and data is deleted after program is quitted. It incorporates the following programming concepts as required by the assignment:
+## How to run
 
-- Classes
-- Objects
-- Inheritance
-- Console Output
-- Selection (if, else, switch)
-- User input
-- Methods
-- Arrays / Indexes
-- Testing
-- Input handling and validation
+You need a Java JDK (version 8 or later). From the project root folder (`omnibank-java-assignment`), run:
 
-In order to obtain extra marks, I incorporated these addition things:
+```bash
+javac -d out $(find src -name "*.java")
+java -cp out omnibank.Main
+```
 
-- Git version control (good history on GitHub)
-- Advanced OOP with the Current Account class extending / inheritance from Account class
-- Learnt and implemented regex (regular expression) for input validation
-- Colours for text
-- Mathematical calculation for compound interest calculator
+The `find` command works on macOS and Linux. On Windows, use Git Bash or WSL, or open the project in an IDE and run `omnibank.Main`.
+
+The banner and menu use ANSI colour codes. Most terminals show them as blue text, but some older Windows consoles show the codes instead.
 
 ## Main Features / Menu
+
+The program first gathers lots of the user's personal informaton as a bank would.
 
 | Key | Option                       |
 | --- | ---------------------------- |
@@ -42,41 +42,57 @@ In order to obtain extra marks, I incorporated these addition things:
 | `V` | View your details            |
 | `Q` | Quit                         |
 
-## Project structure
+### Banking rules
+
+- You can have one account of each type: Current, Savings and Investment.
+- The Current account has a £1000 overdraft, so its balance can go down to -£1000. Savings and Investment accounts cannot go below £0.
+- Amounts cannot be negative and can have at most 2 decimal places (pence).
+- You cannot transfer money from an account into the same account.
+- An overdrawn account cannot be closed until the overdraft is paid off.
+- Everything is stored in memory only, so all data is deleted when the program quits.
+
+## Core Required Programming Concepts Used
+
+| Concept             | Where to find it                                                                                                                                                      |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Console output      | Every class. `PrintBanner`, `PrintMenu` and `ViewDetails` handle the main screens                                                                                     |
+| User input          | A single shared `Scanner` in `Main`, used by `CreateUser`, `ReadAmount`, `ChooseAccountType` and others                                                               |
+| Selection           | `switch` in `HandleMenuSelection`. `if` / `else if` / `else` throughout, e.g. `ChooseAccountType`                                                                     |
+| Loops               | The menu `while` loop in `Main`, validation loops in `CreateUser` and `ReadAmount`, `for` loops in `ViewDetails` and `CompoundInterestCalculator`                     |
+| Methods             | Each action is its own method. Reusable input methods are `ReadAmount`, `ChooseAccountType` and `ChooseOpenAccount`                                                   |
+| Arrays              | `Main.accounts` (one slot per account type, `null` when not open), `Main.accountTypes`, and the days-in-month array in `CreateUser`                                   |
+| Classes and objects | `Account` and `CurrentAccount` objects. Fields are private with getters, except `balance`, which is `protected` so `CurrentAccount` can apply its own withdrawal rule |
+| Inheritance         | `CurrentAccount extends Account`                                                                                                                                      |
+| Polymorphism        | `CurrentAccount` overrides `withdraw` to allow the overdraft. Code that calls `withdraw` on an `Account` gets the right rules automatically                           |
+| Exception handling  | `try` / `catch (NumberFormatException)` when reading numbers                                                                                                          |
+| Testing             | The test plan in `test-cases.xlsx`                                                                                                                                    |
+
+### Extra features (beyond the taught syllabus)
+
+- **Regular expressions (regex)** to validate the profile questions: names, email, phone number, date of birth, country, occupation, income and UK postcode
+- **Real date checking** with leap years, and `java.time.LocalDate` to reject dates of birth in the future.
+- **Inheritance and method overriding** for the Current account's overdraft.
+- **Compound interest calculator.**
+- **Coloured console output** with ANSI escape codes and an ASCII art banner
+- **Git version control** throughout development consistenly and clear git commit messages.
+
+## Project Strucutre
 
 ```
 src/omnibank/
-├── Main.java          Starts the program and runs the menu loop. Stores the user's details and accounts
-├── actions/           What each menu option does (OpenAccount, Deposit, Withdraw, Transfer,
-│                      CompoundInterestCalculator, CloseAccount) and CreateUser
-├── input/             Reading and checking user input (HandleMenuSelection, ChooseAccountType,
-│                      ChooseOpenAccount, ReadAmount)
-├── model/             Account class, and CurrentAccount, which extends it (inheritance) to add the overdraft
-└── ui/                Printing the banner, the menu and the user details (V)
+├── Main.java        Starts the program and runs the menu loop. Stores the user's details and accounts
+├── actions/         What each menu option does: OpenAccount, Deposit, Withdraw, Transfer,
+│                    CompoundInterestCalculator, CloseAccount, plus CreateUser
+├── input/           Reading and checking user input: HandleMenuSelection, ChooseAccountType,
+│                    ChooseOpenAccount, ReadAmount
+├── model/           Account, and CurrentAccount, which extends it to add the overdraft
+└── ui/              Printing the banner, the menu and the user's details
 ```
 
-## Testing
+## References and help used
 
-The test cases for my app are all in the spreadsheet `test-cases.xlsx`.
-
-## Self Assesment
-
-The self assesment document is in the word document `self-assessment-samuel-forrest`.
-
-## How to run
-
-Go into project root folder (just the folder itself omnibank-java-assignment), and then run this:
-
-```bash
-javac -d out $(find src -name "*.java")
-java -cp out omnibank.Main
-```
-
-## Documentation & Help
-
-[https://www.w3schools.com/java/default.asp](https://www.w3schools.com/java/default.asp)
-[https://docs.oracle.com/javase/tutorial/](https://docs.oracle.com/javase/tutorial/)
-[https://regex101.com/](https://regex101.com/)
-[https://chatgpt.com](https://chatgpt.com)
-[https://git-scm.com/docs](https://git-scm.com/docs)
-[https://junit.org/](https://junit.org/)
+- [W3Schools Java tutorial](https://www.w3schools.com/java/default.asp)
+- [Oracle Java tutorials](https://docs.oracle.com/javase/tutorial/)
+- [regex101](https://regex101.com/), for building and testing regular expressions
+- [Git documentation](https://git-scm.com/docs)
+- [ChatGPT](https://chatgpt.com)
