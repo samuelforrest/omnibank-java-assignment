@@ -26,6 +26,8 @@ In order to obtain extra marks, I incorporated these addition things:
 - Git version control (good history on GitHub)
 - Advanced OOP with the Current Account class extending / inheritance from Account class
 - Learnt and implemented regex (regular expression) for input validation
+- Colours for text
+- Mathematical calculation for compound interest calculator
 
 ## Main Features / Menu
 
@@ -65,7 +67,16 @@ The self assesment document is in the word document `self-assessment-samuel-forr
 
 Go into project root folder (just the folder itself omnibank-java-assignment), and then run this:
 
-```
+```bash
 javac -d out $(find src -name "*.java")
 java -cp out omnibank.Main
 ```
+
+## Documentation & Help
+
+[https://www.w3schools.com/java/default.asp](https://www.w3schools.com/java/default.asp)
+[https://docs.oracle.com/javase/tutorial/](https://docs.oracle.com/javase/tutorial/)
+[https://regex101.com/](https://regex101.com/)
+[https://chatgpt.com](https://chatgpt.com)
+[https://git-scm.com/docs](https://git-scm.com/docs)
+[https://junit.org/](https://junit.org/)
