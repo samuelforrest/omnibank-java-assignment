@@ -8,7 +8,24 @@ GitHub Source Code URL: [https://github.com/samuelforrest/omnibank-java-assignme
 
 ## About the program
 
-Omni Bank is a console-based banking app written in Java, everything is local and data is deleted after program is quitted. It incorporates Java Object Orientation principles.
+Omni Bank is a console-based banking app written in Java, everything is local and data is deleted after program is quitted. It incorporates the following programming concepts as required by the assignment:
+
+- Classes
+- Objects
+- Inheritance
+- Console Output
+- Selection (if, else, switch)
+- User input
+- Methods
+- Arrays / Indexes
+- Testing
+- Input handling and validation
+
+In order to obtain extra marks, I incorporated these addition things:
+
+- Git version control (good history on GitHub)
+- Advanced OOP with the Current Account class extending / inheritance from Account class
+- Learnt and implemented regex (regular expression) for input validation
 
 ## Main Features / Menu
 
@@ -39,6 +56,10 @@ src/omnibank/
 ## Testing
 
 The test cases for my app are all in the spreadsheet `test-cases.xlsx`.
+
+## Self Assesment
+
+The self assesment document is in the word document `self-assessment-samuel-forrest`.
 
 ## How to run
 
