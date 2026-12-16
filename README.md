@@ -67,12 +67,14 @@ The program first gathers lots of the user's personal informaton as a bank would
 
 ### Extra features (beyond the taught syllabus)
 
-- **Regular expressions (regex)** to validate the profile questions: names, email, phone number, date of birth, country, occupation, income and UK postcode
-- **Real date checking** with leap years, and `java.time.LocalDate` to reject dates of birth in the future.
-- **Inheritance and method overriding** for the Current account's overdraft.
-- **Compound interest calculator.**
-- **Coloured console output** with ANSI escape codes and an ASCII art banner
-- **Git version control** throughout development consistenly and clear git commit messages.
+| Feature                           | Where to find it             |
+| --------------------------------- | ---------------------------- |
+| Regular expressions (regex)       | `CreateUser`                 |
+| Real date checking                | `CreateUser`                 |
+| Inheritance and method overriding | `CurrentAccount`, `Account`  |
+| Compound interest calculator      | `CompoundInterestCalculator` |
+| Coloured console output           | `PrintBanner`, `PrintMenu`   |
+| Git version control               | Commit history on GitHub     |
 
 ## Project Strucutre
 
